@@ -1,0 +1,17 @@
+{
+ "name": "semib_laprls",
+ "group": "SEMISL_B",
+ "stage": "S-fit",
+ "verdict": "pass",
+ "reason": "above the supervised-only reference",
+ "metric": "test top-1 (36 classes, R18 features)",
+ "value": 0.7256,
+ "chance": 0.6916,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.001,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-24 16:35",
+ "notes": "LapRLS (Belkin et al. 2006): kernel least squares (RBF) with a graph-Laplacian manifold term (kNN 10), one-vs-rest, closed form on a 4000-crop subset; 2671 labelled / 24045 unlabelled crops; seed 777"
+}
